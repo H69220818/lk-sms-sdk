@@ -1,0 +1,53 @@
+{
+  "name": "lk-sms-sdk",
+  "version": "1.0.0",
+  "description": "凌凯短信 SDK for Node.js",
+  "keywords": [
+    "短信",
+    "短信sdk",
+    "短信平台",
+    "短信平台"
+  ],
+  "homepage": "https://github.com/H69220818/lk-sms-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/H69220818/lk-sms-sdk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/H69220818/lk-sms-sdk.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "胡再靖",
+    "email": "69220818@qq.com",
+    "url": "https://github.com/H69220818"
+  },
+  "type": "commonjs",
+  "main": "src/index.ts",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "node ./examples/test.ts"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "iconv-lite": "^0.7.2",
+    "qs": "^6.15.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "@types/iconv-lite": "^0.0.1",
+    "@types/node": "^25.4.0",
+    "@types/qs": "^6.15.0",
+    "eslint": "^10.0.3",
+    "jest": "^30.3.0",
+    "jsdoc": "^4.0.5",
+    "nock": "^14.0.11",
+    "prettier": "^3.8.1",
+    "standard-version": "^9.5.0",
+    "typescript": "^5.9.3"
+  }
+}
